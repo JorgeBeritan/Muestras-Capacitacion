@@ -32,5 +32,3 @@
    `lab/iat_demo_sin_antivm.exe` (SHA-256 `6c37c0a3…2a4518`) es **solo para el instructor**: muestra el FLAG con doble clic.
 2. Copiar `iat_demo.exe` y `resolver_hashes.py` a cada VM (FLARE-VM): PEStudio, DIE, FLOSS,
    capa, Ghidra, x64dbg + ScyllaHide, CyberChef, y la carpeta `tools` (strings + objdump).
-3. Completar en la portada `[Nombre del instructor]` y `[Fecha]`.
-4. Compartir el deck desde su menú Share si otros lo tienen que abrir.
