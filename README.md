@@ -29,7 +29,7 @@
 
 
 1. Repartir el `lab/iat_demo.exe` (con anti-VM, SHA-256 `c25d3073…43e9e0`). Si hay que recompilar, **solo con `lab/build.ps1`** (un `zig cc` a mano sin `-O1` cambia todas las direcciones) y actualizar el hash en el guion.
-   `lab/iat_demo_sin_antivm.exe` (SHA-256 `6c37c0a3…2a4518`) es **solo para el instructor**: muestra el FLAG con doble clic. No repartir.
+   `lab/iat_demo_sin_antivm.exe` (SHA-256 `6c37c0a3…2a4518`) es **solo para el instructor**: muestra el FLAG con doble clic.
 2. Copiar `iat_demo.exe` y `resolver_hashes.py` a cada VM (FLARE-VM): PEStudio, DIE, FLOSS,
    capa, Ghidra, x64dbg + ScyllaHide, CyberChef, y la carpeta `tools` (strings + objdump).
 3. Completar en la portada `[Nombre del instructor]` y `[Fecha]`.
